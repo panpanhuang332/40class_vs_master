@@ -1,0 +1,94 @@
+<!-- ===================== 研究所課程對照（附錄） =====================
+     貼入位置：index.html 中「備課檢核表」的 </section> 之後、<footer> 之前。
+     樣式已 scoped 在 #gradmap 底下，色碼全部沿用 :root 變數，不影響其他區塊。
+====================================================================== -->
+<section id="gradmap" class="alt">
+  <style>
+    #gradmap .gm-scroll{overflow-x:auto;}
+    #gradmap table{
+      width:100%;min-width:640px;border-collapse:separate;border-spacing:0;
+      background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+      box-shadow:var(--shadow);overflow:hidden;font-size:.92rem;line-height:1.65;
+    }
+    #gradmap th{
+      font-family:"Space Grotesk","Noto Sans TC",sans-serif;font-size:.72rem;
+      letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--text-soft);
+      text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);
+      background:var(--jade-soft);
+    }
+    #gradmap td{padding:14px 18px;border-bottom:1px dashed var(--line);vertical-align:top;}
+    #gradmap tr:last-child td{border-bottom:none;}
+    #gradmap .gm-chip{
+      display:inline-block;font-family:"Space Grotesk",sans-serif;font-size:.68rem;
+      font-weight:600;letter-spacing:.12em;color:#fff;background:var(--gc,var(--jade));
+      border-radius:6px;padding:2px 8px;margin-right:8px;white-space:nowrap;
+    }
+    #gradmap .gm-unit{font-weight:700;white-space:nowrap;}
+    #gradmap .gm-seg{display:block;font-size:.78rem;color:var(--text-soft);margin-top:2px;}
+    #gradmap .gm-none{color:var(--l4);font-weight:700;}
+    #gradmap .gm-note{
+      margin-top:22px;background:var(--paper-2);border:1px solid var(--line);
+      border-left:4px solid var(--jade);border-radius:10px;padding:16px 20px;
+      font-size:.88rem;color:var(--text-soft);line-height:1.8;
+    }
+    #gradmap .gm-note b{color:var(--text);}
+  </style>
+
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">附錄</div>
+      <h2>這門課通往哪裡：研究所課程對照</h2>
+      <p>修完 40 段，約等於商研所／企研所「研究方法」的前三分之二＋「多變量分析」的問卷量化主線——減掉數學推導，補上研究所假設你已會、實際上多數人不會的研究語言，以及沒有正式課程教的論文寫作訓練。</p>
+    </div>
+
+    <div class="gm-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:34%">本課單元</th>
+            <th>商研所／企研所對應</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="gm-chip" style="--gc:var(--l0)">L0</span><span class="gm-unit">單元一 · 課程導論與研究語言</span><span class="gm-seg">第 1–4 段</span></td>
+            <td>「研究方法」開課前的隱形先備知識——課堂假設你已聽得懂變項、樣本、母體，實際上多數在職生正是卡在這裡。</td>
+          </tr>
+          <tr>
+            <td><span class="gm-chip" style="--gc:var(--l1)">L1</span><span class="gm-unit">單元二 · 研究問題與變項設計</span><span class="gm-seg">第 5–9 段</span></td>
+            <td>「研究方法」前半：研究問題形成、觀念性架構、假設發展（Sekaran &amp; Bougie、Cooper &amp; Schindler 教科書第 2–5 章範圍）。</td>
+          </tr>
+          <tr>
+            <td><span class="gm-chip" style="--gc:var(--l2)">L2</span><span class="gm-unit">單元三 · 資料整理與描述統計</span><span class="gm-seg">第 10–13 段</span></td>
+            <td>大學部統計學（一）內容；研究所視為先備知識，「多變量分析」頂多第一週帶過。</td>
+          </tr>
+          <tr>
+            <td><span class="gm-chip" style="--gc:var(--l2)">L2</span><span class="gm-unit">單元四 · 差異檢定</span><span class="gm-seg">第 14–20 段</span></td>
+            <td>大學部統計學（二）：t／ANOVA／卡方——研究所同樣當作你已經會。</td>
+          </tr>
+          <tr>
+            <td><span class="gm-chip" style="--gc:var(--l2)">L2</span><span class="gm-unit">單元五 · 關聯與迴歸</span><span class="gm-seg">第 21–26 段</span></td>
+            <td>「多變量分析」的正式起點：複迴歸（Hair et al. 經典教科書即由此開場）。</td>
+          </tr>
+          <tr>
+            <td><span class="gm-chip" style="--gc:var(--l3)">L3</span><span class="gm-unit">單元六 · 問卷研究與量表分析</span><span class="gm-seg">第 27–33 段</span></td>
+            <td>橫跨兩門課：量表發展與信效度屬「研究方法」測量章；EFA 是「多變量分析」正式章節。</td>
+          </tr>
+          <tr>
+            <td><span class="gm-chip" style="--gc:var(--l4)">L4</span><span class="gm-unit">單元七 · 進階模型</span><span class="gm-seg">第 34–37 段</span></td>
+            <td>「多變量分析」後半，或獨立開設的「結構方程模式」／「高等研究方法」；中介與調節常在專題研討補足。</td>
+          </tr>
+          <tr>
+            <td><span class="gm-chip" style="--gc:var(--lx)">FIN</span><span class="gm-unit">單元八 · 論文寫作與整合</span><span class="gm-seg">第 38–40 段</span></td>
+            <td><span class="gm-none">沒有對應的正式課程</span>——這一塊在研究所交給指導教授 meeting 與學生自行摸索。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="gm-note">
+      <b>研究所會多教什麼：</b>「研究方法」另有科學哲學與典範、質化方法（個案、紮根、深度訪談）、實驗設計與內外部效度、抽樣理論、共同方法變異（CMV）、研究倫理；「多變量分析」另有邏輯斯迴歸（正是決策樹先擱置的那一格）、MANOVA、判別與集群分析，以及矩陣與估計原理的數學層。<br>
+      <b>定位一句話：</b>修完 40 段，等於拿到這兩門課的入場券，並已先走完台灣商管碩士論文最常用的主線——問卷 → 信效度 → 迴歸／SEM。之後進碩士班，兩門課給你的是主線以外的<b>方法廣度</b>與<b>數學深度</b>，不是從零開始。
+    </div>
+  </div>
+</section>
